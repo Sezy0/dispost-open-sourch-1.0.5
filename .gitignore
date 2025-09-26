@@ -1,0 +1,40 @@
+# Laravel Backend
+dispost-backend/vendor/
+dispost-backend/node_modules/
+dispost-backend/.env
+dispost-backend/.env.local
+dispost-backend/.env.production
+dispost-backend/storage/logs/*
+dispost-backend/storage/framework/cache/*
+dispost-backend/storage/framework/sessions/*
+dispost-backend/storage/framework/views/*
+dispost-backend/bootstrap/cache/*
+dispost-backend/public/hot
+dispost-backend/public/storage
+dispost-backend/public/build
+dispost-backend/.phpunit.result.cache
+dispost-backend/.DS_Store
+dispost-backend/Thumbs.db
+
+# Next.js Frontend
+dispost-frontend/node_modules/
+dispost-frontend/.next/
+dispost-frontend/out/
+dispost-frontend/.env.local
+dispost-frontend/.env.production
+dispost-frontend/.env.development
+dispost-frontend/.vercel
+dispost-frontend/.DS_Store
+dispost-frontend/Thumbs.db
+
+# Database files
+*.sql
+*.db
+
+# Other files
+tweakcn/
+*.md
+*.bat
+*.log
+.DS_Store
+Thumbs.db
